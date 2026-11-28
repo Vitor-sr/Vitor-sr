@@ -7,7 +7,7 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
 
 ## Contato
 
-<img align="left" width="320" src="https://i.pinimg.com/736x/83/10/f4/8310f4ad2fd9b0804b278f46b320046e.jpg" alt="Contato"/>
+<img align="left" width="320" src="https://i.pinimg.com/736x/e4/23/cc/e423cc6459d8ba92372f284e0e7c62e9.jpg" alt="Contato"/>
 
 <br><br><br><br>
 
