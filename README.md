@@ -5,9 +5,9 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
 - **Residente em Engenharia de Software na UCB:** desenvolvimento de soluções para GovTechs e startups, com uso de Node.js, PostgreSQL, React, Git, GitHub, Docker e metodologias ágeis.
 - **Estagiário de TI no TRE-DF:** suporte técnico, gestão patrimonial de ativos de TI e apoio à administração de redes locais.
 
-<img align="right" width="180" src="https://i.pinimg.com/736x/2c/2e/b3/2c2eb34ffa635babe56bec4b13356fe9.jpg" alt="Mãos"/>
-
 ## Contato
+
+<img align="right" width="150" src="https://i.pinimg.com/736x/2c/2e/b3/2c2eb34ffa635babe56bec4b13356fe9.jpg" alt="Mãos"/>
 
 [![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=9B4DFF&color=9B4DFF)](mailto:vitorhsenav@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=9B4DFF&color=9B4DFF)](https://www.linkedin.com/in/vitorhugosena/)
@@ -43,7 +43,7 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
     <td valign="top" width="50%">
       <h3><a href="https://github.com/Vitor-sr/Escola_de_musica">em breve</a></h3>
       <p>em breve</p>
-      <img src="https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+      <img src="https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Fava"/>
     </td>
   </tr>
 </table>
