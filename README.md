@@ -12,7 +12,7 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
 
 ## Tecnologias
 
-<img align="right" width="280" src="https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif" alt="Setup"/>
+<img align="right" width="240" src="https://i.pinimg.com/736x/2c/2e/b3/2c2eb34ffa635babe56bec4b13356fe9.jpg" alt="Mãos"/>
 
 **Back-end**<br>
 <img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
