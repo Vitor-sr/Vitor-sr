@@ -7,11 +7,11 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
 
 ## Contato
 
-<img align="left" width="200" src="https://i.pinimg.com/1200x/44/a3/d1/44a3d17dea5ec11f27445fece8e137ba.jpg" alt="Contato"/>
+<img align="left" width="320" src="https://i.pinimg.com/736x/83/10/f4/8310f4ad2fd9b0804b278f46b320046e.jpg" alt="Contato"/>
 
-<br><br><br>
+<br><br><br><br>
 
-&nbsp;&nbsp;&nbsp;[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=9B4DFF&color=9B4DFF)](mailto:vitorhsenav@gmail.com)
+[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=9B4DFF&color=9B4DFF)](mailto:vitorhsenav@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=9B4DFF&color=9B4DFF)](https://www.linkedin.com/in/vitorhugosena/)
 
 <br clear="both">
