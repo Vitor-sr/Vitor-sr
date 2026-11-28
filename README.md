@@ -3,13 +3,15 @@
 Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB), com foco em desenvolvimento e arquitetura de sistemas. Desenvolvo APIs REST com <b>Java e Spring Boot</b> e com <b>Node.js</b>, modelando bancos relacionais em <b>MySQL</b> e <b>PostgreSQL</b>. Uso <b>Git e GitHub</b> para versionamento e colaboração em times ágeis (Scrum/Kanban), e o <b>Insomnia</b> para testar e documentar APIs.
 
 - **Residente em Engenharia de Software na UCB:** desenvolvimento de soluções para GovTechs e startups, com uso de Node.js, PostgreSQL, React, Git, GitHub, Docker e metodologias ágeis.
-- **Estagiário de TI no TRE-DF:** suporte técnico, gestão patrimonial de ativos de TI e apoio à administração de redes locais.
+- **Estagiário de TI no TRE-DF (desde 09/2025):** suporte técnico, gestão patrimonial de ativos de TI e apoio à administração de redes locais.
 
 ## Contato
 
-<img align="right" width="150" src="https://i.pinimg.com/736x/2c/2e/b3/2c2eb34ffa635babe56bec4b13356fe9.jpg" alt="Mãos"/>
+<img align="left" width="200" src="https://i.pinimg.com/1200x/44/a3/d1/44a3d17dea5ec11f27445fece8e137ba.jpg" alt="Contato"/>
 
-[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=9B4DFF&color=9B4DFF)](mailto:vitorhsenav@gmail.com)
+<br><br><br>
+
+&nbsp;&nbsp;&nbsp;[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=9B4DFF&color=9B4DFF)](mailto:vitorhsenav@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=9B4DFF&color=9B4DFF)](https://www.linkedin.com/in/vitorhugosena/)
 
 <br clear="both">
@@ -43,7 +45,7 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
     <td valign="top" width="50%">
       <h3><a href="https://github.com/Vitor-sr/Escola_de_musica">em breve</a></h3>
       <p>em breve</p>
-      <img src="https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Fava"/>
+      <img src="https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
     </td>
   </tr>
 </table>
