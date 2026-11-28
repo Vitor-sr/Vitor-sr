@@ -1,3 +1,5 @@
+<img align="right" width="220" src="https://i.pinimg.com/736x/2c/2e/b3/2c2eb34ffa635babe56bec4b13356fe9.jpg" alt="Mãos"/>
+
 ## Engenheiro de Software
 
 Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB), com foco em desenvolvimento e arquitetura de sistemas. Desenvolvo APIs REST com <b>Java e Spring Boot</b> e com <b>Node.js</b>, modelando bancos relacionais em <b>MySQL</b> e <b>PostgreSQL</b>. Uso <b>Git e GitHub</b> para versionamento e colaboração em times ágeis (Scrum/Kanban), e o <b>Insomnia</b> para testar e documentar APIs.
@@ -10,9 +12,9 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
 [![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=9B4DFF&color=9B4DFF)](mailto:vitorhsenav@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=9B4DFF&color=9B4DFF)](https://www.linkedin.com/in/vitorhugosena/)
 
-## Tecnologias
+<br clear="both">
 
-<img align="right" width="240" src="https://i.pinimg.com/736x/2c/2e/b3/2c2eb34ffa635babe56bec4b13356fe9.jpg" alt="Mãos"/>
+## Tecnologias
 
 **Back-end**<br>
 <img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
@@ -33,8 +35,6 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
 <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 <img src="https://img.shields.io/badge/INSOMNIA-4000BF?style=for-the-badge&logo=insomnia&logoColor=white" alt="Insomnia"/>
-
-<br clear="both">
 
 ## 🚀 Projetos em destaque
 
