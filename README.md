@@ -1,3 +1,5 @@
+<img align="right" width="260" src="https://i.pinimg.com/736x/e4/23/cc/e423cc6459d8ba92372f284e0e7c62e9.jpg" alt="Sobre mim"/>
+
 ## Engenheiro de Software
 
 Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB), com foco em desenvolvimento e arquitetura de sistemas. Desenvolvo APIs REST com <b>Java e Spring Boot</b> e com <b>Node.js</b>, modelando bancos relacionais em <b>MySQL</b> e <b>PostgreSQL</b>. Uso <b>Git e GitHub</b> para versionamento e colaboração em times ágeis (Scrum/Kanban), e o <b>Insomnia</b> para testar e documentar APIs.
@@ -5,14 +7,12 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
 - **Residente em Engenharia de Software na UCB:** desenvolvimento de soluções para GovTechs e startups, com uso de Node.js, PostgreSQL, React, Git, GitHub, Docker e metodologias ágeis.
 - **Estagiário de TI no TRE-DF (desde 09/2025):** suporte técnico, gestão patrimonial de ativos de TI e apoio à administração de redes locais.
 
-## Contato
+<br clear="both">
 
-<img align="right" width="320" src="https://i.pinimg.com/736x/e4/23/cc/e423cc6459d8ba92372f284e0e7c62e9.jpg" alt="Contato"/>
+## Contato
 
 [![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=9B4DFF&color=9B4DFF)](mailto:vitorhsenav@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=9B4DFF&color=9B4DFF)](https://www.linkedin.com/in/vitorhugosena/)
-
-<br clear="both">
 
 ## Tecnologias
 
