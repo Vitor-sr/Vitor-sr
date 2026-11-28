@@ -2,7 +2,7 @@
 
 Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB), com foco em desenvolvimento e arquitetura de sistemas. Desenvolvo APIs REST com <b>Java e Spring Boot</b> e com <b>Node.js</b>, modelando bancos relacionais em <b>MySQL</b> e <b>PostgreSQL</b>. Uso <b>Git e GitHub</b> para versionamento e colaboração em times ágeis (Scrum/Kanban), e o <b>Insomnia</b> para testar e documentar APIs.
 
-- **Residente em Engenharia de Software na UCB:** desenvolvimento de soluções para GovTechs e startups, com o uso de Nodejs, PostegrastSQl, ReactJS, GitHub, Git, Docker, Metodologia ágeis e etc..
+- **Residente em Engenharia de Software na UCB:** desenvolvimento de soluções para GovTechs e startups, com uso de Node.js, PostgreSQL, React, Git, GitHub, Docker e metodologias ágeis.
 - **Estagiário de TI no TRE-DF (desde 09/2025):** suporte técnico, gestão patrimonial de ativos de TI e apoio à administração de redes locais.
 
 ## Contato
@@ -19,6 +19,7 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
       <img src="https://img.shields.io/badge/SPRING-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring"/>
       <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
       <img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+      <img src="https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
       <img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
       <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
       <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL"/>
@@ -38,10 +39,9 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
 <table>
   <tr>
     <td valign="top" width="50%">
-      <h3><a href="https://github.com/Vitor-sr/Escola_de_musica">Em breve</a></h3>
-      <p>Em breve</p>
+      <h3><a href="https://github.com/Vitor-sr/Escola_de_musica">🎵 Escola de Música</a></h3>
+      <p>[descreva em uma frase o que o sistema faz]</p>
       <img src="https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
     </td>
-    
   </tr>
 </table>
