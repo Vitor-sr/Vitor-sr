@@ -1,6 +1,6 @@
-<img align="right" width="260" src="https://i.pinimg.com/736x/e4/23/cc/e423cc6459d8ba92372f284e0e7c62e9.jpg" alt="Sobre mim"/>
-
 ## Engenheiro de Software
+
+<img align="right" width="240" src="https://i.pinimg.com/736x/e4/23/cc/e423cc6459d8ba92372f284e0e7c62e9.jpg" alt="Sobre mim"/>
 
 Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB), com foco em desenvolvimento e arquitetura de sistemas. Desenvolvo APIs REST com <b>Java e Spring Boot</b> e com <b>Node.js</b>, modelando bancos relacionais em <b>MySQL</b> e <b>PostgreSQL</b>. Uso <b>Git e GitHub</b> para versionamento e colaboração em times ágeis (Scrum/Kanban), e o <b>Insomnia</b> para testar e documentar APIs.
 
