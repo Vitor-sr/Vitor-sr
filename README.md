@@ -12,9 +12,7 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
 
 ## Tecnologias
 
-<p align="center">
-  <img src="https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif" width="100%" alt="Setup"/>
-</p>
+<img align="right" width="280" src="https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif" alt="Setup"/>
 
 **Back-end**<br>
 <img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
@@ -35,6 +33,8 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
 <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 <img src="https://img.shields.io/badge/INSOMNIA-4000BF?style=for-the-badge&logo=insomnia&logoColor=white" alt="Insomnia"/>
+
+<br clear="both">
 
 ## 🚀 Projetos em destaque
 
