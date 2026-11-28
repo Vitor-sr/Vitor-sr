@@ -39,13 +39,9 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
   <tr>
     <td valign="top" width="50%">
       <h3><a href="https://github.com/Vitor-sr/Escola_de_musica">🎵 Escola de Música</a></h3>
-      <p>[o que o sistema faz]</p>
+      <p>Por ai</p>
       <img src="https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
     </td>
-    <td valign="top" width="50%">
-      <h3><a href="https://github.com/Vitor-sr/Gest-o-de-estoque">📦 Gestão de Estoque</a></h3>
-      <p>[o que o sistema faz]</p>
-      <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-    </td>
+    
   </tr>
 </table>
