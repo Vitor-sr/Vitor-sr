@@ -38,8 +38,8 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
 <table>
   <tr>
     <td valign="top" width="50%">
-      <h3><a href="https://github.com/Vitor-sr/Escola_de_musica">🎵 Escola de Música</a></h3>
-      <p>Por ai</p>
+      <h3><a href="https://github.com/Vitor-sr/Escola_de_musica">Em breve</a></h3>
+      <p>Em breve</p>
       <img src="https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
     </td>
     
