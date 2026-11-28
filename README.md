@@ -1,11 +1,11 @@
-<img align="right" width="220" src="https://i.pinimg.com/736x/2c/2e/b3/2c2eb34ffa635babe56bec4b13356fe9.jpg" alt="Mãos"/>
-
 ## Engenheiro de Software
 
 Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB), com foco em desenvolvimento e arquitetura de sistemas. Desenvolvo APIs REST com <b>Java e Spring Boot</b> e com <b>Node.js</b>, modelando bancos relacionais em <b>MySQL</b> e <b>PostgreSQL</b>. Uso <b>Git e GitHub</b> para versionamento e colaboração em times ágeis (Scrum/Kanban), e o <b>Insomnia</b> para testar e documentar APIs.
 
 - **Residente em Engenharia de Software na UCB:** desenvolvimento de soluções para GovTechs e startups, com uso de Node.js, PostgreSQL, React, Git, GitHub, Docker e metodologias ágeis.
-- **Estagiário de TI no TRE-DF (desde 09/2025):** suporte técnico, gestão patrimonial de ativos de TI e apoio à administração de redes locais.
+- **Estagiário de TI no TRE-DF:** suporte técnico, gestão patrimonial de ativos de TI e apoio à administração de redes locais.
+
+<img align="right" width="180" src="https://i.pinimg.com/736x/2c/2e/b3/2c2eb34ffa635babe56bec4b13356fe9.jpg" alt="Mãos"/>
 
 ## Contato
 
