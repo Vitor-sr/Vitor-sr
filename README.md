@@ -6,25 +6,6 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
 
 <br clear="both">
 
-## Experiência
-
-**Desenvolvedor de Software (Residência) · UCB** | set/2026 – dez/2026
-
-Atuei no back-end da plataforma web do Polo Criativo Tecnológico do Setor Comercial Sul, por meio da Imersão Tecnológica – Pitch UCB, vinculada ao Programa de Extensão SER Mais.
-
-- Levantei requisitos e participei de reuniões semanais com o cliente.
-- Produzi a documentação técnica e de requisitos do projeto.
-- Desenvolvi o back-end em Node.js, com CRUDs para gestão de conteúdo.
-- Utilizei PostgreSQL para armazenar e organizar os dados.
-- Integrei a API do Instagram, o feed RSS do Google News e um mapa 3D.
-- Configurei testes automatizados no GitHub e um ambiente local de testes com Docker.
-
-**Estagiário de TI · TRE-DF** | set/2025 – atual
-
-- Prestei atendimento e suporte técnico aos usuários, resolvendo incidentes de hardware e software para reduzir a inatividade das equipes e apoiar a continuidade do processo eleitoral.
-- Instalei e configurei computadores e apoiei a administração de redes locais.
-- Apoiei a gestão patrimonial de ativos tecnológicos e o controle de acesso a locais com equipamentos sensíveis, contribuindo para a rastreabilidade dos processos administrativos.
-
 ## Contato
 
 [![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=9B4DFF&color=9B4DFF)](mailto:vitorhsenav@gmail.com)
