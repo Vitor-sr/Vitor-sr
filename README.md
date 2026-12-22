@@ -34,10 +34,10 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
 <img src="https://img.shields.io/badge/INSOMNIA-4000BF?style=for-the-badge&logo=insomnia&logoColor=white" alt="Insomnia"/>
 
 ## 🚀 Projetos em destaque
-
+ 
 <table>
   <tr>
-    <td valign="top">
+    <td valign="top" width="50%">
       <h3><a href="https://polosetorcomercialsul.com.br">Plataforma do Polo Criativo Tecnológico do SCS</a></h3>
       <p>Plataforma web que dá visibilidade ao Polo, apresentando sua estrutura, pesquisas e resultados. Atuei no back-end.</p>
       <img src="https://img.shields.io/badge/NODE.JS-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
@@ -46,6 +46,17 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
       <img src="https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
       <img src="https://img.shields.io/badge/API_REST-009688?style=flat-square" alt="API REST"/>
       <img src="https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=databricks&logoColor=white" alt="SQL"/>
+    </td>
+    <td valign="top" width="50%">
+      <h3><a href="https://agendamentonaregua.online">Na Régua – Agendamento para barbearia</a></h3>
+      <p>Sistema de agendamento online com painel do barbeiro, notificações por WhatsApp, PWA com notificações push e planos pagos via Pix (Mercado Pago). Publicado em servidor próprio com Docker e Cloudflare Tunnel.</p>
+      <img src="https://img.shields.io/badge/NODE.JS-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+      <img src="https://img.shields.io/badge/EXPRESS-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+      <img src="https://img.shields.io/badge/MYSQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+      <img src="https://img.shields.io/badge/DOCKER-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+    </td>
+  </tr>
+</table>?style=flat-square&logo=databricks&logoColor=white" alt="SQL"/>
     </td>
   </tr>
 </table>
