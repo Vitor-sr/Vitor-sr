@@ -56,7 +56,4 @@ Estudante de Engenharia de Software na Universidade Católica de Brasília (UCB)
       <img src="https://img.shields.io/badge/DOCKER-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
     </td>
   </tr>
-</table>?style=flat-square&logo=databricks&logoColor=white" alt="SQL"/>
-    </td>
-  </tr>
 </table>
